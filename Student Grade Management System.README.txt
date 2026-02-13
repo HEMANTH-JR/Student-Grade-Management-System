@@ -1,0 +1,25 @@
+# Student Grade Management System
+
+## Description
+This is a simple Java console-based application that calculates 
+student average marks and assigns grades.
+
+##Features
+- Accepts student details
+- Calculates average
+- Assigns grade (A, B, C, F)
+- Displays formatted student report
+
+##Technologies Used
+- Java
+- OOP Concepts
+
+##How to Run
+1.Compile:
+   javac StudentGradeSystem.java
+
+2.Run:
+   java StudentGradeSystem
+
+##Author
+Hemanth J R

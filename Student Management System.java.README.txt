@@ -1,0 +1,41 @@
+Student Management System (Java)
+A simple Java console-based application to manage student records using Object-Oriented Programming concepts.
+🚀 Features
+Add student records
+Store multiple students using ArrayList
+Display student details
+Simple and clean OOP structure
+Beginner-friendly Java project
+🛠️ Technologies Used java
+OOP (Classes & Objects)
+ArrayList (Collections Framework)
+📂 Project Structure
+StudentManagementSystem/
+│
+├── Student.java
+└── Main.java
+🧑‍💻 How It Works
+Student.java
+Contains the Student class with:
+Roll Number
+Name
+Age
+Display method
+Main.java
+Creates multiple Student objects
+Stores them in an ArrayList
+Displays all student records
+🎯 Learning Concepts Covered
+Classes and Objects
+Constructors
+Encapsulation
+Java Collections (ArrayList)
+Basic Looping (for-each loop)
+📌 Future Improvements
+Add menu-driven system
+Add update and delete options
+Store data in file
+Connect with database (JDBC)
+👨‍💻 Author
+Hemanth J R
+Engineering Student
